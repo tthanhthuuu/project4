@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Alice's Adventures in Wonderland – E-Book</title>
+  <link rel="stylesheet" href="styles.css">
+
+  <style>
+    .intro-shell {
+      max-width: 52rem;
+      margin: 2.5rem auto;
+      padding: 0 1rem 2rem;
+    }
+
+    .intro-card {
+      display: grid;
+      grid-template-columns: minmax(0, 1.1fr) minmax(0, 1.6fr);
+      gap: 2rem;
+      background: #fffdf5;
+      border: 1px solid #cab899;
+      box-shadow: 0 0 35px rgba(0,0,0,0.18);
+      padding: 2.2rem;
+    }
+
+    .intro-cover {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .intro-cover img {
+      max-width: 100%;
+      border: 4px solid #d2c4a8;
+      box-shadow: 0 0 18px rgba(0,0,0,0.25);
+    }
+
+    .intro-text h2 {
+      font-family: "Great Vibes", cursive;
+      font-size: 2.8rem;
+      margin: 0 0 .5rem;
+      color: #3d2e1f;
+    }
+
+    .intro-text p {
+      margin: .6rem 0;
+      text-align: justify;
+    }
+
+    .intro-meta {
+      font-size: .95rem;
+      margin-top: .7rem;
+      color: #5c4b34;
+    }
+
+    .intro-buttons {
+      margin-top: 1.4rem;
+    }
+
+    .intro-buttons a {
+      text-decoration: none;
+      display: inline-block;
+      margin-right: .8rem;
+      margin-bottom: .5rem;
+      padding: .5rem 1.2rem;
+      border-radius: 999px;
+      border: 1px solid #b8a88a;
+      background: #5e4a33;
+      color: #f5ecd9;
+      font-size: 1rem;
+      transition: .15s;
+    }
+
+    .intro-buttons a.secondary {
+      background: #f2e6cf;
+      color: #3c2e21;
+    }
+
+    .intro-buttons a:hover {
+      filter: brightness(1.05);
+      transform: translateY(-1px);
+    }
+
+    .intro-quote {
+      margin-top: 1.2rem;
+      font-style: italic;
+      font-size: .98rem;
+      color: #6a5840;
+    }
+
+    .intro-quote span {
+      font-family: "Great Vibes", cursive;
+      font-size: 1.4rem;
+    }
+
+    .intro-bottom-nav {
+      text-align: center;
+      margin-top: 1.5rem;
+    }
+
+    @media (max-width: 800px) {
+      .intro-card {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>Alice's Adventures in Wonderland</h1>
+      <p class="chapter-subtitle">by Lewis Carroll</p>
+    <nav class="top-nav">
+      <a href="index.html">Home</a>
+    
+      <a href="chapter1.html">Chapter 1</a>
+      <a href="chapter2.html">Chapter 2</a>
+      <a href="chapter3.html">Chapter 3</a>
+    </nav>
+  </header>
+
+  <div class="intro-shell">
+    <div class="intro-card">
+      <div class="intro-cover">
+        <img src="Cover.png" alt="Vintage illustration of Alice on the book cover">
+      </div>
+
+      <div class="intro-text">
+        <h2>Welcome to Wonderland</h2>
+        <p>
+          This e-book site presents the opening chapters of
+          <em>Alice's Adventures in Wonderland</em> in a vintage book style, with
+          warm paper tones, classic serif type, and hand-written titles to echo
+          the feeling of an old, well-loved story.
+        </p>
+        <p>
+          Use the chapter links to wander through rabbit holes, pools of tears,
+          and curious races. The layout is kept simple on purpose so the focus
+          stays on the text and illustrations.
+        </p>
+
+        <p class="intro-meta">
+          Project by <strong>Thu Thanh Truong</strong>. Text and images from the
+          public domain.
+        </p>
+
+        <div class="intro-buttons">
+          <a href="chapter1.html">Start Reading – Chapter 1</a>
+          <a href="chapter2.html" class="secondary">Jump to Chapter 2</a>
+          <a href="chapter3.html" class="secondary">Jump to Chapter 3</a>
+        </div>
+
+        <div class="intro-quote">
+          <span>“</span>
+          Curiouser and curiouser! May this little web book feel like opening a
+          worn, familiar copy of Alice from an old wooden shelf.
+        </div>
+      </div>
+    </div>
+
+    <div class="intro-bottom-nav">
+      <nav class="bottom-nav">
+        <a href="chapter1.html">Chapter 1</a>
+        <a href="chapter2.html">Chapter 2</a>
+        <a href="chapter3.html">Chapter 3</a>
+      </nav>
+    </div>
+  </div>
+<footer>
+  <div class="resources">
+    <h3>Resources</h3>
+
+    <p>
+      Story and images are in the public domain.  
+      Source:
+      <a href="https://www.loc.gov/item/12031272" target="_blank">
+        Library of Congress (LOC)
+      </a>.
+    </p>
+
+    <p>
+      Fonts used:
+      <a href="https://fonts.google.com/specimen/Rye?query=rye" target="_blank">Rye</a>,
+      <a href="https://fonts.google.com/specimen/Cormorant+Garamond?query=Cormorant+Garamond" target="_blank">Cormorant Garamond</a>,
+      <a href="https://fonts.google.com/specimen/Great+Vibes?query=great" target="_blank">Great Vibes</a>
+      — courtesy of Google Fonts.
+    </p>
+
+    <p>
+      Page design &copy; 2025 Thu Thanh Truong for BATECH 189.
+    </p>
+  </div>
+</footer>
+
+
+</body>
+</html>

@@ -1,0 +1,174 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Great+Vibes&family=Rye&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 21px;
+  color: #3b2f23;
+  line-height: 1.5;
+  background: url("oldpaper.png") repeat;
+  background-size: 700px;
+}
+
+header {
+  background: #76532d;
+  color: #271d13;
+  padding: 1.5rem;
+  border-bottom: 5px solid #3e3023;
+  text-align: center;
+}
+
+header h1 {
+  font-family: "Rye", cursive;
+  font-size: 4rem;
+  margin: 0;
+  font-weight: 400;
+  letter-spacing: 1px;
+}
+
+.top-nav, .bottom-nav {
+  text-align: center;
+  margin: 1.5rem 0;
+}
+
+nav a {
+  background: none;
+  padding: 0;
+  color: #3b2f23;
+  border: none;
+  text-decoration: none;
+  font-size: 1.5rem;
+  margin: 0 .7rem;
+  font-family: "Cormorant Garamond", serif;
+  border-bottom: 2px solid transparent;
+  transition: .2s ease;
+  font-weight: 600;  
+}
+
+nav a:hover {
+  border-bottom: 2px solid #24190a;
+  color: #2a2017;
+}
+
+main {
+  max-width: 45rem;
+  margin: 2.5rem auto;
+  background: rgba(255, 250, 241, 0.92);
+  padding: 2.5rem;
+  border: 1px solid #bfae8a;
+  box-shadow: 0 0 25px rgba(0,0,0,0.28), 0 0 6px rgba(0,0,0,0.15) inset;
+}
+
+.chapter-heading {
+  font-family: "Great Vibes", cursive;
+  font-size: 2.7rem;
+  font-weight: 400;
+  color: #3d2e1f;
+  margin-bottom: .3rem;
+}
+
+.chapter-subtitle {
+  font-family: "Great Vibes", cursive;
+  font-size: 3rem;
+  margin-bottom: 0rem;
+  color: #271c10;
+  font-weight: 400;
+  text-align: center;
+}
+
+p {
+  text-align: justify;
+  margin: 1rem 0;
+}
+
+.dropcap::first-letter {
+  font-size: 3.4rem;
+  font-weight: 600;
+  float: left;
+  line-height: .78;
+  padding-right: .25rem;
+  color: #5a4533;
+  font-family: "Cormorant Garamond", serif;
+}
+
+.float-img {
+  float: right;
+  max-width: 260px;
+  margin-left: 1.2rem;
+  margin-bottom: 1.2rem;
+  border: 3px solid #d2c4a8;
+  box-shadow: 0 0 12px rgba(0,0,0,0.18);
+}
+
+.clearfix::after {
+  content: "";
+  display: block;
+  clear: both;
+}
+
+footer {
+  text-align: center;
+  padding: 1.5rem;
+  color: #3b2f23;
+  font-size: .95rem;
+}
+
+.mouse-tail {
+  white-space: pre;
+  font-family: inherit;
+  line-height: 1.65;
+}
+.divider {
+  text-align: center;
+  margin: 2.5rem 0 1rem;
+  font-size: 1.4rem;
+  color: #4a3b2a;
+  letter-spacing: 0.2rem;
+  opacity: 0.9;
+  font-family: "Cormorant Garamond", serif;
+}
+
+footer {
+  text-align: center;
+  padding: 1.5rem;
+  color: #3b2f23;
+  font-size: .95rem;
+}
+
+.resources {
+  max-width: 48rem;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.resources h3 {
+  font-size: 1.13rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin: 0 0 .3rem;
+  color: #573f24;
+}
+
+.resources p {
+  margin: 0.2rem 0;
+  font-size: 1rem;
+}
+.chapter-image img {
+  max-width: 60%;
+  display: block;
+  margin: 0.5rem auto 1.3rem;
+  border: 1px solid #bba88c;
+  border-radius: 4px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.22);
+}
+main header {
+  background: transparent;
+  color: inherit;
+  border-bottom: none;
+  padding: 0;
+  text-align: left;
+}
